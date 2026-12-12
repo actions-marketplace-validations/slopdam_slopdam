@@ -21,7 +21,7 @@ jobs:
           - python: "3.9"
             os: ubuntu-24.04
     steps:
-      - uses: actions/checkout@v7
+      - uses: actions/checkout@v7.0.1
       - uses: actions/setup-python@v7
         with:
           python-version: ${{ matrix.python }}
@@ -32,7 +32,7 @@ jobs:
     # The project's own log strings must pass its own linter, run through the published GitHub Action.
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v7
+      - uses: actions/checkout@v7.0.1
       - uses: ./
         with:
           paths: src/
@@ -42,7 +42,7 @@ jobs:
     # Timing of clean() on typical log lines, shown in the job summary. Informational, never fails.
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v7
+      - uses: actions/checkout@v7.0.1
       - uses: actions/setup-python@v7
         with:
           python-version: "3.12"
@@ -52,7 +52,7 @@ jobs:
     # spec/rules.json and the expected outputs in spec/conformance.json must match the Python source.
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v7
+      - uses: actions/checkout@v7.0.1
         with:
           fetch-depth: 0 # check_frozen.py compares with the last release tag
       - uses: actions/setup-python@v7
@@ -68,7 +68,7 @@ jobs:
     # The sdist and wheel build, pass twine's metadata check and work when installed.
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v7
+      - uses: actions/checkout@v7.0.1
       - uses: actions/setup-python@v7
         with:
           python-version: "3.12"
@@ -91,7 +91,7 @@ jobs:
       run:
         working-directory: js
     steps:
-      - uses: actions/checkout@v7
+      - uses: actions/checkout@v7.0.1
       - uses: actions/setup-node@v7
         with:
           node-version: ${{ matrix.node }}
@@ -106,7 +106,7 @@ jobs:
       run:
         working-directory: vscode
     steps:
-      - uses: actions/checkout@v7
+      - uses: actions/checkout@v7.0.1
       - uses: actions/setup-node@v7
         with:
           node-version: "22"
@@ -121,7 +121,7 @@ jobs:
       run:
         working-directory: js
     steps:
-      - uses: actions/checkout@v7
+      - uses: actions/checkout@v7.0.1
       - uses: actions/setup-node@v7
         with:
           node-version: "24"
@@ -148,7 +148,7 @@ jobs:
       run:
         working-directory: go
     steps:
-      - uses: actions/checkout@v7
+      - uses: actions/checkout@v7.0.1
       - uses: actions/setup-go@v7
         with:
           go-version: ${{ matrix.go }}
@@ -165,7 +165,7 @@ jobs:
       run:
         working-directory: go/vet
     steps:
-      - uses: actions/checkout@v7
+      - uses: actions/checkout@v7.0.1
       - uses: actions/setup-go@v7
         with:
           go-version: stable
@@ -194,7 +194,7 @@ jobs:
       run:
         working-directory: rust
     steps:
-      - uses: actions/checkout@v7
+      - uses: actions/checkout@v7.0.1
       - run: rustup toolchain install ${{ matrix.rust }} --profile minimal --component rustfmt,clippy && rustup default ${{ matrix.rust }}
       - run: cmp src/spec.json ../spec/rules.json
       - run: cargo fmt --check
@@ -213,7 +213,7 @@ jobs:
       run:
         working-directory: java
     steps:
-      - uses: actions/checkout@v7
+      - uses: actions/checkout@v7.0.1
       - uses: actions/setup-java@v6
         with:
           distribution: temurin
