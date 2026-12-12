@@ -106,7 +106,7 @@ slopdam/ (이 저장소)
 - [x] 1.1 스트리밍 필터: 모델 출력이 흘러나오는 동안 끝난 줄부터 하나씩 정리. Python(`slopdam.stream`)과 JavaScript(`@slopdam/core/stream`) ([#85](https://github.com/slopdam/slopdam/issues/85))
 - [x] 1.2 `slopdam fix --verify`: 문자열 리터럴 안의 글자 말고 다른 것이 바뀌는 수정은 거부. Python은 문법 트리로, 다른 언어는 토큰으로 확인 ([#86](https://github.com/slopdam/slopdam/issues/86))
 - [x] 1.3 `slopdam report`: 코드베이스의 1,000줄당 흔적 수를 규칙별, 폴더별로 텍스트, JSON, CI 요약용 Markdown으로 보고. 발견 수를 셀 뿐 품질 점수를 매기지는 않음 ([#87](https://github.com/slopdam/slopdam/issues/87))
-- [ ] chatter-tagger v3: 더 많은 로그 형식과 언어. 사람이 직접 쓴 새 블라인드 세트에서 기준을 넘을 때만 공개하고, 계속 선택 사항 ([#88](https://github.com/slopdam/slopdam/issues/88))
+- [x] 1.4 chatter-tagger v3: 더 많은 로그 형식과 언어. 사람이 직접 쓴 새 블라인드 세트에서 기준을 넘을 때만 공개하고, 계속 선택 사항 ([#88](https://github.com/slopdam/slopdam/issues/88))
 
 ## 범위 밖
 

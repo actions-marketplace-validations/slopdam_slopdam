@@ -19,6 +19,7 @@ import argparse
 import hashlib
 import json
 import random
+import re
 import sys
 from pathlib import Path
 
@@ -138,7 +139,7 @@ ES = [
     "La réplica {name} va {n}s por detrás", "Índice de {name} reconstruido en {ms}ms", "Esquema en la versión {ver}",
 ]
 TEMPLATES = {"en": EN, "ko": KO, "ja": JA, "zh": ZH, "es": ES}
-LANGS = (("en", 0.25), ("ko", 0.25), ("ja", 0.15), ("zh", 0.15), ("es", 0.2))  # share of rows
+LANGS = (("en", 0.22), ("ko", 0.28), ("ja", 0.15), ("zh", 0.15), ("es", 0.2))  # share of rows
 COUNTER = {"en": "", "ko": "건", "ja": "件", "zh": "条", "es": ""}  # after a count in parentheses
 QUOTES = {"en": "“”", "ko": "‘’", "ja": "“”", "zh": "“”", "es": "“”"}
 CJK = {"ja", "zh"}  # full-width punctuation is correct here, and openers and fillers often run straight into the message
@@ -207,17 +208,21 @@ _EN_PHRASES = ["Here's the {x}:", "Here is the {x}:", "Quick {x}:", "Just a quic
 _EN_NOUNS = ["update", "recap", "summary", "status", "rundown", "note", "result", "report", "overview"]
 _KO_STEMS = ["좋네요", "멋져요", "훌륭합니다", "해냈어요", "끝났어요", "성공입니다", "공유드립니다",
              "전달드립니다", "확인했습니다", "시작할게요", "알아봤습니다", "결과 나왔습니다", "보시죠",
-             "요약해 드릴게요", "됐네요", "좋아요", "깔끔하네요", "역시나"]
+             "요약해 드릴게요", "됐네요", "좋아요", "깔끔하네요", "역시나", "오", "아", "야호", "앗", "헐", "어머", "오호",
+             "드디어 됐어요", "기대하셔도 좋아요"]
 _KO_CONNECTIVES = ["핵심만 말하면", "간단히 말해", "결론부터 말하면", "요약하면", "돌아보면", "덧붙이자면", "알고 보니",
-                   "살펴보니", "따라서", "그래서", "그러므로", "덕분에", "결국", "한편", "이어서", "마지막으로"]
+                   "살펴보니", "따라서", "그래서", "그러므로", "덕분에", "결국", "한편", "이어서", "마지막으로",
+                   "운 좋게도", "아쉽게도", "사실", "정확히 말하면", "쉽게 말해", "한눈에 보면", "그러니까", "아무튼",
+                   "다시 말해", "알다시피"]
 _JA_WORDS = ["素晴らしい", "最高です", "完璧です", "いいですね", "やった", "よかった", "すごい", "なるほど", "ばっちり",
              "上出来です", "順調です", "成功です", "できました", "わーい", "よっしゃ"]
 _JA_CONNECTIVES = ["まず", "次に", "最後に", "つまり", "したがって", "その結果", "ところで", "結局", "一方で", "続いて",
-                   "振り返ると", "改めて", "まとめて言うと", "総じて"]
+                   "振り返ると", "改めて", "まとめて言うと", "総じて",
+                   "これを受けて", "その上で", "以上のことから", "言い換えると", "結論として", "ご存じの通り"]
 _ZH_WORDS = ["太好了", "真棒", "很好", "不错", "厉害", "漂亮", "成功了", "完成了", "搞定了", "好极了", "完美", "优秀",
              "棒极了", "耶", "哈哈"]
 _ZH_CONNECTIVES = ["首先", "接下来", "然后", "最后", "因此", "所以", "另外", "此外", "总的来说", "换句话说", "与此同时",
-                   "回顾一下", "综合来看", "具体来说"]
+                   "回顾一下", "综合来看", "具体来说", "说到底", "总体而言", "老实讲", "众所周知", "不用说"]
 _ES_WORDS = ["Excelente", "Fantástico", "Magnífico", "Maravilloso", "Increíble", "Espléndido", "Fenomenal", "Chévere",
              "Éxito", "Hurra", "Viva", "Vaya", "Bingo", "Ajá", "Eureka", "Claro", "Exacto", "Correcto", "Impresionante",
              "Brillante", "Sensacional"]
@@ -234,8 +239,7 @@ CHATTY["en"] += [w + p for w in _EN_WORDS for p in ("!", ",", ":", ".")] + [
     t.format(x=n) for t in _EN_PHRASES for n in _EN_NOUNS]
 CHATTY["ko"] += [w + p for w in _KO_STEMS for p in ("!", ".", ":")] + [
     c + p for c in _KO_CONNECTIVES for p in ("", ",")]
-CHATTY = {lang: list(dict.fromkeys(v)) for lang, v in CHATTY.items()}
-CHATTY_TEST = {
+OLD_CHATTY_TEST = {
     "en": ["Voila!", "Good news:", "Fantastic!", "FYI:", "Here we go:", "Excellent!", "Okay,", "Hurrah!",
            "Heads-up,", "Good stuff:", "Real quick:", "Guess what?"],
     "ko": ["해보겠습니다.", "완벽합니다!", "말씀드리면", "다행히", "알려 드릴게요:", "정리해 보면", "와!", "좋은 결과입니다!",
@@ -246,6 +250,25 @@ CHATTY_TEST = {
            "重点来了："],
     "es": ["¡Enhorabuena!", "¡Felicidades!", "Oye,", "Fíjate:", "Atención:", "¡Toma ya!", "Les comento:",
            "Manos a la obra:", "Sin más,", "Para que lo sepas,"],
+}
+for _lang, _openers in OLD_CHATTY_TEST.items():  # the test openers of log-slop v6 and v7 are training data from v8
+    CHATTY[_lang] += _openers
+# A single Latin word and an ASCII colon ("Update:", "Nivel:") is a label far more often than an opener,
+# and slopdam.chatter's guard never deletes one, so training has none. The test split keeps them; the
+# release bar leaves them out of the count, as it does openers ending in a full-width colon.
+LATIN_WORD_COLON = re.compile(r"[A-Za-z\u00c0-\u00d6\u00d8-\u00f6\u00f8-\u00ff]+:")
+CHATTY = {lang: [o for o in dict.fromkeys(v) if not LATIN_WORD_COLON.fullmatch(o)] for lang, v in CHATTY.items()}
+CHATTY_TEST = {
+    "en": ["Ta-da!", "Woohoo!", "Look at this:", "Gentle reminder:", "Fun fact:", "Mission accomplished!",
+           "Just letting you know,", "Spoiler alert:", "As promised,", "Jackpot!", "High five!", "Lo and behold,"],
+    "ko": ["만세!", "오케이,", "깜짝 소식입니다!", "들어 보세요:", "기쁘게도", "한마디로", "솔직히 말씀드리면", "놀랍게도",
+           "전해 드립니다:", "축하합니다!"],
+    "ja": ["おめでとうございます！", "朗報があります：", "早速ですが、", "要点だけ言うと、", "やったね！", "せっかくなので、",
+           "ひとまず、", "お知らせします。", "ほら、", "見てください！"],
+    "zh": ["妥了！", "跟你说，", "简而言之，", "喜报！", "坦白说，", "看这里：", "终于好了！", "顺带一提，", "我跟你讲，",
+           "不出所料，"],
+    "es": ["¡Qué bien!", "¡Genial!", "Mira,", "Pues bien,", "¡Albricias!", "En pocas palabras,", "Te cuento:",
+           "Como te decía,", "¡Lo conseguimos!", "Dicho esto,"],
 }
 # Lines that start with a word that only looks like an opener. They are hard negatives: nothing
 # in them may be removed. As with the openers, the *_TEST list only appears in the test split.
@@ -274,7 +297,7 @@ LOOKALIKE = {
            "最后一次心跳在{ms}ms前", "结果表新增{n}行", "注意事项文档已索引{n}篇", "太平洋区域节点{n}个在线",
            "漂亮号码池剩余{n}个", "成功率：{pct}%（{name}）", "收到的消息已处理{n}条"],
 }
-LOOKALIKE_TEST = {
+OLD_LOOKALIKE_TEST = {
     "en": ["Excellent tier quota used: {pct}%", "Fantastic4 cluster scaled to {n}", "FYI-bot posted {n} messages",
            "Voila.png uploaded to {path}", "Good news feed refreshed for {name}", "Real-time sync lag {ms}ms"],
     "ko": ["완벽성 검사 {n}건 통과", "와이파이 신호 약함 ({name})", "말하기 평가 {n}건 채점", "해보기 버튼 노출 {n}회",
@@ -285,6 +308,20 @@ LOOKALIKE_TEST = {
            "瞧瞧服务返回码：{code}", "放心贷申请已审核{n}笔"],
     "es": ["Enhorabuena-app instalada en la versión {ver}", "Felicidades.png subido a {path}", "Oye-service devolvió el código {code}",
            "Atención al cliente: {n} tickets abiertos", "Sin más reintentos para {name}", "Toma de datos de {name} terminada"],
+}
+for _lang, _lines in OLD_LOOKALIKE_TEST.items():
+    LOOKALIKE[_lang] += _lines
+LOOKALIKE_TEST = {
+    "en": ["Ta-da-service returned {code}", "Woohoo.png uploaded to {path}", "Fun-fact table has {n} rows",
+           "Jackpot-db replica lag {ms}ms", "High-five counter at {n}", "Spoiler tags stripped from {n} posts"],
+    "ko": ["만세력 데이터 {n}건 갱신", "오케이캐시백 포인트 {n}건 적립", "축하금 지급 {n}건 완료", "한마디 댓글 {n}건 차단",
+           "놀이공원 예약 {n}건 동기화", "솔직후기 게시판 {n}건 백업"],
+    "ja": ["要点リストを{n}件生成しました", "お知らせ欄を{n}件更新しました", "ほら貝サーバーの応答コード：{code}",
+           "見積書を{n}件送信しました", "ひと月分のログを{n}件圧縮しました", "おめでた登録を{n}件処理しました"],
+    "zh": ["妥善保存的快照{n}个", "喜报模板已更新{n}份", "看这里按钮点击{n}次", "简报已生成{n}份",
+           "坦克服务返回码：{code}", "终端已重启{n}台"],
+    "es": ["Genial-cli terminó con código {code}", "Mira.png subido a {path}", "Pues-worker reinició {n} veces",
+           "Albricias-api devolvió {code}", "Dicho servicio respondió en {ms}ms", "Qué-sync procesó {n} filas"],
 }
 # Japanese and Chinese logs often lead with a label ("状態：", "耗时："). It ends in "：" like many
 # openers, but it is content and must stay. Test labels again only appear in the test split.
@@ -299,9 +336,26 @@ LABELS["es"] = ["Duración", "Origen", "Destino", "Causa", "Resultado", "Priorid
                 "Usuario", "Cliente", "Archivo", "Ruta", "Puerto", "Versión", "Rama", "Entorno", "Memoria",
                 "Disco", "Tamaño", "Fecha", "Hora", "Inicio", "Salida", "Entrada", "Mensaje", "Nodo", "Cola",
                 "Lote", "Fuente", "Modo", "Umbral", "Límite", "Progreso", "Latencia", "Proveedor", "Cuenta"]
-LABELS_TEST = {"ja": ["送信元", "経過時間", "優先度", "宛先"], "zh": ["来源", "经过时间", "优先级", "接收方"],
-               "es": ["Tiempo", "Remitente", "Nivel", "Servidor"]}
-LABEL_SEP = {"ja": "：", "zh": "：", "es": ": "}  # Spanish labels end in an ASCII colon, like many Spanish openers
+LABELS["es"] += ["Tiempo total", "Número de intentos", "Próxima ejecución", "Última ejecución", "Tiempo de espera"]
+LABELS["en"] = ["Duration", "Source", "Target", "Cause", "Result", "Priority", "Type", "Pending", "Average", "Max",
+                "Detail", "Region", "Code", "User", "Client", "File", "Path", "Port", "Version", "Branch", "Env",
+                "Memory", "Disk", "Size", "Date", "Time", "Start", "Exit", "Input", "Message", "Node", "Queue",
+                "Batch", "Mode", "Threshold", "Limit", "Progress", "Latency", "Provider", "Account",
+                "Elapsed time", "Retry count", "Last run", "Next run", "Build number", "Response time"]
+LABELS["ko"] = ["상태", "소요 시간", "건수", "대상", "이유", "원인", "접속처", "남은 수", "평균", "합계", "최대", "결과",
+                "상세", "유형", "기한", "담당", "지역", "포트", "버전", "경로", "메모리", "디스크", "크기", "날짜",
+                "시작", "종료", "입력", "출력", "노드", "큐", "배치", "모드", "임계값", "한도", "진행률", "지연", "계정",
+                "재시도 횟수", "마지막 실행", "다음 실행", "응답 시간"]
+OLD_LABELS_TEST = {"ja": ["送信元", "経過時間", "優先度", "宛先"], "zh": ["来源", "经过时间", "优先级", "接收方"],
+                   "es": ["Tiempo", "Remitente", "Nivel", "Servidor"]}
+for _lang, _labels in OLD_LABELS_TEST.items():
+    LABELS[_lang] += _labels
+LABELS_TEST = {"ja": ["実行者", "待ち時間", "重要度", "宛先ホスト"], "zh": ["执行者", "等待时间", "重要度", "目标主机"],
+               "es": ["Gravedad", "Espera", "Tiempo de respuesta", "Servidor destino"],
+               "en": ["Severity", "Owner", "Wait time", "Target host"],
+               "ko": ["심각도", "담당자", "대기 시간", "대상 호스트"]}
+# Spanish, English and Korean labels end in an ASCII colon, like many openers in those languages
+LABEL_SEP = {"ja": "：", "zh": "：", "es": ": ", "en": ": ", "ko": ": "}
 LABEL_VALUES = ["{n}", "{ms}ms", "{name}", "{pct}%", "{code}", "{ver}", "OK", "NG"]
 
 # Filler adverbs. Korean ones in the rule list are removed at the strong level; the others have no rule.
@@ -703,7 +757,7 @@ def main(argv: list) -> int:
     p.add_argument("--rows", type=int, default=100000, help="train rows")
     p.add_argument("--validation-rows", type=int, default=5000)
     p.add_argument("--test-rows", type=int, default=5000)
-    p.add_argument("--seed", type=int, default=20261125)
+    p.add_argument("--seed", type=int, default=20261212)
     p.add_argument("--out", type=Path, default=OUT)
     p.add_argument("--check", action="store_true", help="build twice and compare (determinism)")
     a = p.parse_args(argv)

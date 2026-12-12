@@ -106,7 +106,7 @@ Every 1.x step keeps the promise of 1.0: no change to the output of any released
 - [x] 1.1 Streaming filter: clean model output as it streams, one finished line at a time, in Python (`slopdam.stream`) and JavaScript (`@slopdam/core/stream`) ([#85](https://github.com/slopdam/slopdam/issues/85))
 - [x] 1.2 `slopdam fix --verify`: refuse a fix that changes anything but the text inside string literals, checked on the syntax tree for Python and on the token stream for the other languages ([#86](https://github.com/slopdam/slopdam/issues/86))
 - [x] 1.3 `slopdam report`: how many traces a codebase has per 1,000 lines, by rule and by folder, as text, JSON or Markdown for a CI summary. It counts findings; it does not score quality ([#87](https://github.com/slopdam/slopdam/issues/87))
-- [ ] chatter-tagger v3: more log formats and languages, released only after it meets the bar on a new blind handwritten set, still optional ([#88](https://github.com/slopdam/slopdam/issues/88))
+- [x] 1.4 chatter-tagger v3: more log formats and languages, released only after it meets the bar on a new blind handwritten set, still optional ([#88](https://github.com/slopdam/slopdam/issues/88))
 
 ## Out of scope
 

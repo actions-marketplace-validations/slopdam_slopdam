@@ -27,7 +27,7 @@ Needs `pip install -U huggingface_hub` and a write token for the `slopdam` organ
 ```bash
 hf repos create slopdam/log-slop --type dataset
 cp hf/dataset/README.md hf/dataset/out/README.md
-hf upload slopdam/log-slop hf/dataset/out . --type dataset --commit-message "log-slop from slopdam 0.11.0"
+hf upload slopdam/log-slop hf/dataset/out . --type dataset --commit-message "log-slop v8 from slopdam 1.1.0"
 ```
 
 ```bash
@@ -55,7 +55,7 @@ python hf/model/finetune.py --rows 100000 --epochs 3 --hand handwritten3.jsonl  
 hf repos create slopdam/chatter-tagger --type model
 hf upload slopdam/chatter-tagger hf/model/out/distilbert-tagger . --commit-message "chatter-tagger"
 hf upload slopdam/chatter-tagger hf/model/card/README.md README.md
-hf upload slopdam/chatter-tagger hf/model/chatter.py chatter.py
+hf upload slopdam/chatter-tagger src/slopdam/chatter.py chatter.py
 ```
 
 Set `id2label` in `config.json` to `KEEP`, `DELETE`, `UPPER` before uploading. A new version is released only if it meets the bar in the model card on a handwritten set written before its training run.
