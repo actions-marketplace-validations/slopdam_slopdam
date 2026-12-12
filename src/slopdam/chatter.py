@@ -29,7 +29,7 @@ from functools import lru_cache
 from typing import Optional
 
 MODEL = "slopdam/chatter-tagger"
-REVISION = "c0f0e70d082bd2b28d91d48f083585441193c8a0"  # v2
+REVISION = "0d275569d985c4451f7a480b140f36ef505488d0"  # v3
 INSTALL = 'the chatter model needs the optional dependencies: pip install "slopdam[chatter]"'
 
 KEEP, DELETE, UPPER = 0, 1, 2

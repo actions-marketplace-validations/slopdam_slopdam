@@ -5,7 +5,7 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). Ver
 ## [Unreleased]
 
 ### Added
-- chatter-tagger v3 (#88): trained on log-slop v8, it removes openers in Spanish too, and inside JSON, logfmt and timestamped lines. On v8 `test` it removes 93.3% of unseen openers (91.2% counting the ones the guard keeps by design) and changes none of the lines it should leave alone; v2 removes 81.6% there and changes 5.4%, mostly held-out labels. It was gated by handwritten set 10, written before training, and removes fewer English and Korean openers than v2 on sets 3 and 4. The model card has the full evaluation. `slopdam.chatter` and the Space keep using v2 until v3 is on the Hub and pinned.
+- chatter-tagger v3 (#88): trained on log-slop v8, it removes openers in Spanish too, and inside JSON, logfmt and timestamped lines. On v8 `test` it removes 93.3% of unseen openers (91.2% counting the ones the guard keeps by design) and changes none of the lines it should leave alone; v2 removes 81.6% there and changes 5.4%, mostly held-out labels. It was gated by handwritten set 10, written before training, and removes fewer English and Korean openers than v2 on sets 3 and 4. The model card has the full evaluation. `slopdam.chatter` (`--chatter`) and the Space now load v3 at a pinned revision; log-slop v8 is on the Hub.
 - log-slop v8: the generator adds English and Korean label lines, more Korean openers, and a new held-out `test` split (templates, openers, labels and look-alike lines) with a new seed; the held-out lists of v6 and v7 move to training.
 
 ### Changed

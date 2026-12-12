@@ -103,8 +103,8 @@
   import { Sanitizer, LEVELS } from "https://cdn.jsdelivr.net/npm/@slopdam/core@0.7.0/dist/esm/index.js";
   import { loadVocab, stripLine } from "./chatter.js";
 
-  // slopdam/chatter-tagger v2, int8 ONNX, at a fixed revision
-  const MODEL = "https://huggingface.co/slopdam/chatter-tagger/resolve/dfb1875915980b39342f0ed63e7f171907e9cb1a";
+  // slopdam/chatter-tagger v3, int8 ONNX, at a fixed revision
+  const MODEL = "https://huggingface.co/slopdam/chatter-tagger/resolve/0d275569d985c4451f7a480b140f36ef505488d0";
   const ORT = "https://cdn.jsdelivr.net/npm/onnxruntime-web@1.31.1/dist/ort.wasm.min.mjs";
   let model = null;
   function loadModel() {

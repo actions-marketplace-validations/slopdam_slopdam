@@ -242,7 +242,7 @@ Each piece after the first starts with the line break before it, so a line is sh
 
 ## Chatty openers
 
-At the `strong` level the rules remove about 80 known openers (`Great news!`, `Heads up:`, `살펴보겠습니다.`, `さて、`). For the ones no list can hold, there is an optional model, [slopdam/chatter-tagger](https://huggingface.co/slopdam/chatter-tagger), for English, Korean, Japanese and Chinese. It runs after the rules, only deletes an opener at the start of a line (on a JSON line, a logfmt line or a line with a timestamp and level in front, at the start of the message), and every deletion passes a fixed guard, so a line it is unsure about comes back unchanged. It is off unless you ask for it, and it is a separate install (transformers and torch, about 540 MB for the model on first use).
+At the `strong` level the rules remove about 80 known openers (`Great news!`, `Heads up:`, `살펴보겠습니다.`, `さて、`). For the ones no list can hold, there is an optional model, [slopdam/chatter-tagger](https://huggingface.co/slopdam/chatter-tagger), for English, Korean, Japanese, Chinese and Spanish. It runs after the rules, only deletes an opener at the start of a line (on a JSON line, a logfmt line or a line with a timestamp and level in front, at the start of the message), and every deletion passes a fixed guard, so a line it is unsure about comes back unchanged. It is off unless you ask for it, and it is a separate install (transformers and torch, about 540 MB for the model on first use).
 
 ```bash
 pip install "slopdam[chatter]"
