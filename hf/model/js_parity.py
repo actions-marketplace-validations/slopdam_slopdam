@@ -46,7 +46,7 @@ console.log(JSON.stringify({ lines: n, pieces_differ: pieces, output_differs: te
 
 def main() -> int:
     texts = [r["reader"] for r in load("test")]
-    for h in (3, 4, 5, 6, 7, 8, 9):
+    for h in (3, 4, 5, 6, 7, 8, 9, 10):
         texts += [json.loads(l)["reader"] for l in open(HERE / f"handwritten{h}.jsonl", encoding="utf-8")]
     texts += [json.loads(l)["input"] for l in open(ROOT / "hf" / "dataset" / "real" / "messages.jsonl", encoding="utf-8")]
     texts += EXTRA

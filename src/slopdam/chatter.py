@@ -43,6 +43,9 @@ UNSAFE = re.compile(r"[0-9/\\_=@]|\.\w|\w\.\w")
 # cannot be told from unseen openers.
 CJK_PUNCT = "、，！？：。"
 OPENER_END = re.compile(r"(?:[,:!?.…、，！？。]|[가-힣]*[면로히도피대럼과만데])$")
+# For the same reason a single Latin word and an ASCII colon is not one: "Nivel:", "Source:" and
+# "Update:" are labels far more often than openers.
+WORD_COLON = re.compile(r"[A-Za-z\u00c0-\u00d6\u00d8-\u00f6\u00f8-\u00ff]+:")
 # A log level, a diagnostic label or an exception name says what the line is: never an opener.
 LOG_LABEL = re.compile(
     r"(?i:panic|fatal|error|err|warn|warning|info|debug|trace|note|hint|caution|caused by|exception|traceback"
@@ -125,7 +128,8 @@ def whole_words(offsets: list, labels: list, text: str = "") -> list:
 def guard(text: str, offsets: list, labels: list) -> list:
     """The safety envelope around the model. Per line, deletions are kept only if they form one
     run of whole pieces starting where the line's text starts (after a list or heading marker),
-    leave something behind, end in punctuation (not a full-width "：") or a Korean connective ending, and contain no
+    leave something behind, end in punctuation (not a full-width "：") or a Korean connective ending, are not
+    one Latin word and a colon ("Source:"), and contain no
     digits, paths, file names, key=value or a mix of Latin with Hangul, kana or CJK ideographs, and
     do not start with a log level, a diagnostic label or an exception name ("panic:", "Warning:",
     "경고:", "エラー：", "Advertencia:", "ValueError:"). Upper-casing
@@ -151,6 +155,7 @@ def guard(text: str, offsets: list, labels: list) -> list:
             and first_kept == run[-1] + 1
             and not UNSAFE.search(span)
             and OPENER_END.search(span)
+            and not WORD_COLON.fullmatch(span)
             and not MIXED.search(span)
             and not LOG_LABEL.match(span)
         )

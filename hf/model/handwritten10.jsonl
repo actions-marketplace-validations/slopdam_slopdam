@@ -1,0 +1,44 @@
+{"id": "hand10-00", "input": "Oh boy, the nightly backup completed", "reader": "Oh boy, the nightly backup completed", "target": "The nightly backup completed", "chatter": true}
+{"id": "hand10-01", "input": "{\"level\":\"info\",\"msg\":\"Without further ado, the migration starts now\"}", "reader": "{\"level\":\"info\",\"msg\":\"Without further ado, the migration starts now\"}", "target": "{\"level\":\"info\",\"msg\":\"The migration starts now\"}", "chatter": true}
+{"id": "hand10-02", "input": "level=info msg=\"Happy to report, all 12 checks passed\" env=prod", "reader": "level=info msg=\"Happy to report, all 12 checks passed\" env=prod", "target": "level=info msg=\"All 12 checks passed\" env=prod", "chatter": true}
+{"id": "hand10-03", "input": "[2026-04-11 08:30:00] INFO: Rejoice! Disk usage is back under 70%", "reader": "[2026-04-11 08:30:00] INFO: Rejoice! Disk usage is back under 70%", "target": "[2026-04-11 08:30:00] INFO: Disk usage is back under 70%", "chatter": true}
+{"id": "hand10-04", "input": "Cheers! The certificate was renewed", "reader": "Cheers! The certificate was renewed", "target": "The certificate was renewed", "chatter": true}
+{"id": "hand10-05", "input": "단도직입적으로, 결제 서버가 복구됐습니다", "reader": "단도직입적으로, 결제 서버가 복구됐습니다", "target": "결제 서버가 복구됐습니다", "chatter": true}
+{"id": "hand10-06", "input": "{\"level\":\"info\",\"msg\":\"반갑게도 큐가 비었습니다\"}", "reader": "{\"level\":\"info\",\"msg\":\"반갑게도 큐가 비었습니다\"}", "target": "{\"level\":\"info\",\"msg\":\"큐가 비었습니다\"}", "chatter": true}
+{"id": "hand10-07", "input": "level=warn msg=\"이런, 디스크가 거의 찼습니다\" host=db1", "reader": "level=warn msg=\"이런, 디스크가 거의 찼습니다\" host=db1", "target": "level=warn msg=\"디스크가 거의 찼습니다\" host=db1", "chatter": true}
+{"id": "hand10-08", "input": "대박! 빌드가 3분 만에 끝났습니다", "reader": "대박. 빌드가 3분 만에 끝났습니다", "target": "빌드가 3분 만에 끝났습니다", "chatter": true}
+{"id": "hand10-09", "input": "2026-04-11 08:30:00 INFO  [main] c.e.JobRunner - 보고 드리자면, 정산 작업이 끝났습니다", "reader": "2026-04-11 08:30:00 INFO  [main] c.e.JobRunner - 보고 드리자면, 정산 작업이 끝났습니다", "target": "2026-04-11 08:30:00 INFO  [main] c.e.JobRunner - 정산 작업이 끝났습니다", "chatter": true}
+{"id": "hand10-10", "input": "いやはや、バックアップが終わりました", "reader": "いやはや、バックアップが終わりました", "target": "バックアップが終わりました", "chatter": true}
+{"id": "hand10-11", "input": "{\"level\":\"info\",\"msg\":\"喜ばしいことに、全テストが通りました\"}", "reader": "{\"level\":\"info\",\"msg\":\"喜ばしいことに、全テストが通りました\"}", "target": "{\"level\":\"info\",\"msg\":\"全テストが通りました\"}", "chatter": true}
+{"id": "hand10-12", "input": "level=info msg=\"ご一報まで。キャッシュを再構築しました\" shard=3", "reader": "level=info msg=\"ご一報まで。キャッシュを再構築しました\" shard=3", "target": "level=info msg=\"キャッシュを再構築しました\" shard=3", "chatter": true}
+{"id": "hand10-13", "input": "お待ちかね！新しいビルドが出ました", "reader": "お待ちかね！新しいビルドが出ました", "target": "新しいビルドが出ました", "chatter": true}
+{"id": "hand10-14", "input": "[2026-04-11 08:30:00] WARN: ついでに言うと、証明書が7日で失効します", "reader": "[2026-04-11 08:30:00] WARN: ついでに言うと、証明書が7日で失効します", "target": "[2026-04-11 08:30:00] WARN: 証明書が7日で失効します", "chatter": true}
+{"id": "hand10-15", "input": "好家伙！备份只用了3秒", "reader": "好家伙！备份只用了3秒", "target": "备份只用了3秒", "chatter": true}
+{"id": "hand10-16", "input": "{\"level\":\"info\",\"msg\":\"实不相瞒，索引重建完成了\"}", "reader": "{\"level\":\"info\",\"msg\":\"实不相瞒，索引重建完成了\"}", "target": "{\"level\":\"info\",\"msg\":\"索引重建完成了\"}", "chatter": true}
+{"id": "hand10-17", "input": "level=info msg=\"一切顺利！迁移已结束\" region=cn", "reader": "level=info msg=\"一切顺利！迁移已结束\" region=cn", "target": "level=info msg=\"迁移已结束\" region=cn", "chatter": true}
+{"id": "hand10-18", "input": "话不多说，开始部署", "reader": "话不多说，开始部署", "target": "开始部署", "chatter": true}
+{"id": "hand10-19", "input": "¡Por todo lo alto! El despliegue terminó", "reader": "¡Por todo lo alto! El despliegue terminó", "target": "El despliegue terminó", "chatter": true}
+{"id": "hand10-20", "input": "{\"level\":\"info\",\"msg\":\"Les aviso, la réplica ya está al día\"}", "reader": "{\"level\":\"info\",\"msg\":\"Les aviso, la réplica ya está al día\"}", "target": "{\"level\":\"info\",\"msg\":\"La réplica ya está al día\"}", "chatter": true}
+{"id": "hand10-21", "input": "level=info msg=\"Qué gusto, se procesaron 40 pedidos\" shard=2", "reader": "level=info msg=\"Qué gusto, se procesaron 40 pedidos\" shard=2", "target": "level=info msg=\"Se procesaron 40 pedidos\" shard=2", "chatter": true}
+{"id": "hand10-22", "input": "2026-04-11 08:30:00 INFO  [main] c.e.Ingestor - Ojo al dato: la cola está vacía", "reader": "2026-04-11 08:30:00 INFO  [main] c.e.Ingestor - Ojo al dato: la cola está vacía", "target": "2026-04-11 08:30:00 INFO  [main] c.e.Ingestor - La cola está vacía", "chatter": true}
+{"id": "hand10-23", "input": "En definitiva, el certificado sigue vigente", "reader": "En definitiva, el certificado sigue vigente", "target": "El certificado sigue vigente", "chatter": true}
+{"id": "hand10-24", "input": "Cheers-bot posted 14 messages", "reader": "Cheers-bot posted 14 messages", "target": "Cheers-bot posted 14 messages", "chatter": false}
+{"id": "hand10-25", "input": "{\"level\":\"info\",\"msg\":\"Owner: billing-team\"}", "reader": "{\"level\":\"info\",\"msg\":\"Owner: billing-team\"}", "target": "{\"level\":\"info\",\"msg\":\"Owner: billing-team\"}", "chatter": false}
+{"id": "hand10-26", "input": "level=info msg=\"Queue depth: 41\" shard=1", "reader": "level=info msg=\"Queue depth: 41\" shard=1", "target": "level=info msg=\"Queue depth: 41\" shard=1", "chatter": false}
+{"id": "hand10-27", "input": "Rejoice service is unreachable", "reader": "Rejoice service is unreachable", "target": "Rejoice service is unreachable", "chatter": false}
+{"id": "hand10-28", "input": "[2026-04-11 08:30:00] WARN: Heap usage high on worker-7", "reader": "[2026-04-11 08:30:00] WARN: Heap usage high on worker-7", "target": "[2026-04-11 08:30:00] WARN: Heap usage high on worker-7", "chatter": false}
+{"id": "hand10-29", "input": "Happy path tests skipped on staging", "reader": "Happy path tests skipped on staging", "target": "Happy path tests skipped on staging", "chatter": false}
+{"id": "hand10-30", "input": "Retry budget: exhausted", "reader": "Retry budget: exhausted", "target": "Retry budget: exhausted", "chatter": false}
+{"id": "hand10-31", "input": "원인: 타임아웃", "reader": "원인: 타임아웃", "target": "원인: 타임아웃", "chatter": false}
+{"id": "hand10-32", "input": "{\"level\":\"info\",\"msg\":\"처리 시간: 120ms\"}", "reader": "{\"level\":\"info\",\"msg\":\"처리 시간: 120ms\"}", "target": "{\"level\":\"info\",\"msg\":\"처리 시간: 120ms\"}", "chatter": false}
+{"id": "hand10-33", "input": "이런 경우 재시도하지 않음", "reader": "이런 경우 재시도하지 않음", "target": "이런 경우 재시도하지 않음", "chatter": false}
+{"id": "hand10-34", "input": "결제 모듈 재시작 완료", "reader": "결제 모듈 재시작 완료", "target": "결제 모듈 재시작 완료", "chatter": false}
+{"id": "hand10-35", "input": "実行ユーザー：admin", "reader": "実行ユーザー：admin", "target": "実行ユーザー：admin", "chatter": false}
+{"id": "hand10-36", "input": "{\"level\":\"info\",\"message\":\"お待ち状態のジョブ：3件\"}", "reader": "{\"level\":\"info\",\"message\":\"お待ち状態のジョブ：3件\"}", "target": "{\"level\":\"info\",\"message\":\"お待ち状態のジョブ：3件\"}", "chatter": false}
+{"id": "hand10-37", "input": "念入りチェックを5件実行しました", "reader": "念入りチェックを5件実行しました", "target": "念入りチェックを5件実行しました", "chatter": false}
+{"id": "hand10-38", "input": "负责人：张三", "reader": "负责人：张三", "target": "负责人：张三", "chatter": false}
+{"id": "hand10-39", "input": "{\"level\":\"info\",\"msg\":\"好家伙商城订单已同步12笔\"}", "reader": "{\"level\":\"info\",\"msg\":\"好家伙商城订单已同步12笔\"}", "target": "{\"level\":\"info\",\"msg\":\"好家伙商城订单已同步12笔\"}", "chatter": false}
+{"id": "hand10-40", "input": "level=info msg=\"话费账单已生成8份\"", "reader": "level=info msg=\"话费账单已生成8份\"", "target": "level=info msg=\"话费账单已生成8份\"", "chatter": false}
+{"id": "hand10-41", "input": "Propietario: equipo de pagos", "reader": "Propietario: equipo de pagos", "target": "Propietario: equipo de pagos", "chatter": false}
+{"id": "hand10-42", "input": "{\"level\":\"info\",\"msg\":\"Alegría-api devolvió 200\"}", "reader": "{\"level\":\"info\",\"msg\":\"Alegría-api devolvió 200\"}", "target": "{\"level\":\"info\",\"msg\":\"Alegría-api devolvió 200\"}", "chatter": false}
+{"id": "hand10-43", "input": "2026-04-11 08:30:00 INFO  [main] c.e.Ingestor - Duración de la copia: 42 s", "reader": "2026-04-11 08:30:00 INFO  [main] c.e.Ingestor - Duración de la copia: 42 s", "target": "2026-04-11 08:30:00 INFO  [main] c.e.Ingestor - Duración de la copia: 42 s", "chatter": false}
