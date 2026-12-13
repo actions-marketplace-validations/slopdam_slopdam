@@ -98,7 +98,7 @@ The [log-slop](https://huggingface.co/datasets/slopdam/log-slop) dataset and the
 - [x] Every port passes the full conformance suite in CI: Python, JavaScript (ESM and CommonJS), Go, Java and Rust run every case for both profiles and check that the output is stable on a second pass
 - [x] Documentation site with a rule reference generated from the spec ([slopdam.github.io/slopdam](https://slopdam.github.io/slopdam/), `scripts/gen_site.py`)
 
-### 1.x: where slopdam meets agents (steps 1.1 to 1.3 released: slopdam 1.1.0, @slopdam/core 0.8.0)
+### 1.x: where slopdam meets agents (released: slopdam 1.1.0 and @slopdam/core 0.8.0 ship steps 1.1 to 1.3, slopdam 1.2.0 step 1.4)
 
 Every 1.x step keeps the promise of 1.0: no change to the output of any released conformance case. The rules stay deterministic, and anything that uses a model is optional and off by default.
 
