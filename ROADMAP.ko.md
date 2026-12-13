@@ -98,7 +98,7 @@ slopdam/ (이 저장소)
 - [x] 모든 구현이 CI에서 전체 적합성 사례를 통과: Python, JavaScript(ESM과 CommonJS), Go, Java, Rust가 두 프로필로 모든 사례를 돌리고, 한 번 더 돌려도 결과가 같은지 확인
 - [x] 명세에서 규칙 문서를 생성하는 문서 사이트([slopdam.github.io/slopdam](https://slopdam.github.io/slopdam/ko/), `scripts/gen_site.py`)
 
-### 1.x: 에이전트와 만나는 slopdam(1.1부터 1.3까지 배포됨: slopdam 1.1.0, @slopdam/core 0.8.0)
+### 1.x: 에이전트와 만나는 slopdam(배포됨: 1.1부터 1.3까지는 slopdam 1.1.0과 @slopdam/core 0.8.0, 1.4는 slopdam 1.2.0)
 
 1.x의 모든 단계는 1.0의 약속을 지킵니다. 릴리스된 적합성 사례의 출력은 하나도 바뀌지 않습니다. 규칙은 계속 결정적이고, 모델을 쓰는 기능은 모두 선택 사항이며 기본으로 꺼져 있습니다.
 
@@ -106,7 +106,7 @@ slopdam/ (이 저장소)
 - [x] 1.1 스트리밍 필터: 모델 출력이 흘러나오는 동안 끝난 줄부터 하나씩 정리. Python(`slopdam.stream`)과 JavaScript(`@slopdam/core/stream`) ([#85](https://github.com/slopdam/slopdam/issues/85))
 - [x] 1.2 `slopdam fix --verify`: 문자열 리터럴 안의 글자 말고 다른 것이 바뀌는 수정은 거부. Python은 문법 트리로, 다른 언어는 토큰으로 확인 ([#86](https://github.com/slopdam/slopdam/issues/86))
 - [x] 1.3 `slopdam report`: 코드베이스의 1,000줄당 흔적 수를 규칙별, 폴더별로 텍스트, JSON, CI 요약용 Markdown으로 보고. 발견 수를 셀 뿐 품질 점수를 매기지는 않음 ([#87](https://github.com/slopdam/slopdam/issues/87))
-- [ ] chatter-tagger v3: 더 많은 로그 형식과 언어. 사람이 직접 쓴 새 블라인드 세트에서 기준을 넘을 때만 공개하고, 계속 선택 사항 ([#88](https://github.com/slopdam/slopdam/issues/88))
+- [x] 1.4 chatter-tagger v3: 더 많은 로그 형식과 언어. 사람이 직접 쓴 새 블라인드 세트에서 기준을 넘을 때만 공개하고, 계속 선택 사항 ([#88](https://github.com/slopdam/slopdam/issues/88))
 
 ## 범위 밖
 

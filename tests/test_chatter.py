@@ -37,6 +37,10 @@ def apply(text, deleted_words):
     ("状態：OK", 2, "状態：OK"),                                     # a Japanese or Chinese span ending in "："
     ("Advertencia: memoria al 91%", 2, "Advertencia: memoria al 91%"),  # Spanish log level
     ("¡Excelente! Respaldo completado", 3, "Respaldo completado"),  # inverted exclamation mark
+    ("Nivel: 315 pruebas fallaron", 2, "Nivel: 315 pruebas fallaron"),  # one Latin word and a colon: a label
+    ("Source: orders", 2, "Source: orders"),
+    ("Quick update: cache warmed", 3, "cache warmed"),               # two words and a colon: may be an opener
+    ("Great, cache warmed", 2, "cache warmed"),                     # one word and a comma
 ])
 def test_guard(text, n, want):
     assert apply(text, n) == want

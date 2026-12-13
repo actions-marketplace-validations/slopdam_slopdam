@@ -168,7 +168,7 @@ exclude = ["tests/**"]
 ```yaml
 repos:
   - repo: https://github.com/slopdam/slopdam
-    rev: v1.1.0
+    rev: v1.2.0
     hooks:
       - id: slopdam
 ```
@@ -177,7 +177,7 @@ GitHub Actions에서는 발견한 흔적을 PR에 주석(annotation)으로 표�
 
 ```yaml
 - uses: actions/checkout@v7
-- uses: slopdam/slopdam@v1.1.0
+- uses: slopdam/slopdam@v1.2.0
   with:
     paths: src/
     summary: "true"   # 선택: 작업 요약에 slopdam report 추가
@@ -242,7 +242,7 @@ async for piece in aclean_stream(deltas, profile="dev"):         # 문자열을 
 
 ## 인사말
 
-`strong` 단계에서는 규칙이 알려진 인사말 약 80개(`Great news!`, `Heads up:`, `살펴보겠습니다.`, `さて、`)를 지웁니다. 목록에 담을 수 없는 인사말은 선택 사항인 모델 [slopdam/chatter-tagger](https://huggingface.co/slopdam/chatter-tagger)가 맡습니다. 영어, 한국어, 일본어, 중국어를 지원합니다. 규칙 다음에 돌고, 줄 맨 앞의 인사말을 지우기만 하며(JSON lines, logfmt, 시각과 레벨이 앞에 붙은 줄에서는 메시지 맨 앞), 지울 때마다 정해진 가드를 통과해야 하므로 확실하지 않은 줄은 그대로 돌아옵니다. 요청할 때만 켜지고 따로 설치합니다(transformers와 torch, 처음 쓸 때 모델 약 540 MB).
+`strong` 단계에서는 규칙이 알려진 인사말 약 80개(`Great news!`, `Heads up:`, `살펴보겠습니다.`, `さて、`)를 지웁니다. 목록에 담을 수 없는 인사말은 선택 사항인 모델 [slopdam/chatter-tagger](https://huggingface.co/slopdam/chatter-tagger)가 맡습니다. 영어, 한국어, 일본어, 중국어, 스페인어를 지원합니다. 규칙 다음에 돌고, 줄 맨 앞의 인사말을 지우기만 하며(JSON lines, logfmt, 시각과 레벨이 앞에 붙은 줄에서는 메시지 맨 앞), 지울 때마다 정해진 가드를 통과해야 하므로 확실하지 않은 줄은 그대로 돌아옵니다. 요청할 때만 켜지고 따로 설치합니다(transformers와 torch, 처음 쓸 때 모델 약 540 MB).
 
 ```bash
 pip install "slopdam[chatter]"

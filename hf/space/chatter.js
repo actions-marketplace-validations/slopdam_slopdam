@@ -12,6 +12,7 @@ const LINE_START = /[ \t]*(?:[-*+•][ \t]+|#{1,6}[ \t]+|\p{Nd}+[.)][ \t]+)?/uy;
 const UNSAFE = new RegExp(`[0-9/\\\\_=@]|\\.${W}|${W}\\.${W}`, "u");
 const CJK_PUNCT = "、，！？：。";
 const OPENER_END = /(?:[,:!?.…、，！？。]|[가-힣]*[면로히도피대럼과만데])$/u;
+const WORD_COLON = /^[A-Za-z\u00c0-\u00d6\u00d8-\u00f6\u00f8-\u00ff]+:$/u;
 const LOG_LABEL_I = new RegExp(
   "^(?:panic|fatal|error|err|warn|warning|info|debug|trace|note|hint|caution|caused by|exception|traceback" +
   "|경고|오류|에러|참고|주의|치명적 오류|알림|警告|エラー|注意|情報|致命的エラー|错误|提示|信息|严重|致命错误" +
@@ -101,7 +102,7 @@ export function guard(chars, offsets, labels) {
       offsets[run[0]][0] === start &&
       run.every((v, k) => v === run[0] + k) &&
       firstKept !== null && firstKept === run[run.length - 1] + 1 &&
-      !UNSAFE.test(span) && OPENER_END.test(span) && !MIXED.test(span) &&
+      !UNSAFE.test(span) && OPENER_END.test(span) && !WORD_COLON.test(span) && !MIXED.test(span) &&
       !LOG_LABEL_I.test(span) && !LOG_LABEL.test(span));
     ok = ok && idx.filter((i) => labels[i] === UPPER).every((i) => i === firstKept && run.length > 0);
     if (!ok) for (const i of idx) out[i] = KEEP;

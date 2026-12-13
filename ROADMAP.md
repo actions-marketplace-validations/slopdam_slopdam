@@ -98,7 +98,7 @@ The [log-slop](https://huggingface.co/datasets/slopdam/log-slop) dataset and the
 - [x] Every port passes the full conformance suite in CI: Python, JavaScript (ESM and CommonJS), Go, Java and Rust run every case for both profiles and check that the output is stable on a second pass
 - [x] Documentation site with a rule reference generated from the spec ([slopdam.github.io/slopdam](https://slopdam.github.io/slopdam/), `scripts/gen_site.py`)
 
-### 1.x: where slopdam meets agents (steps 1.1 to 1.3 released: slopdam 1.1.0, @slopdam/core 0.8.0)
+### 1.x: where slopdam meets agents (released: slopdam 1.1.0 and @slopdam/core 0.8.0 ship steps 1.1 to 1.3, slopdam 1.2.0 step 1.4)
 
 Every 1.x step keeps the promise of 1.0: no change to the output of any released conformance case. The rules stay deterministic, and anything that uses a model is optional and off by default.
 
@@ -106,7 +106,7 @@ Every 1.x step keeps the promise of 1.0: no change to the output of any released
 - [x] 1.1 Streaming filter: clean model output as it streams, one finished line at a time, in Python (`slopdam.stream`) and JavaScript (`@slopdam/core/stream`) ([#85](https://github.com/slopdam/slopdam/issues/85))
 - [x] 1.2 `slopdam fix --verify`: refuse a fix that changes anything but the text inside string literals, checked on the syntax tree for Python and on the token stream for the other languages ([#86](https://github.com/slopdam/slopdam/issues/86))
 - [x] 1.3 `slopdam report`: how many traces a codebase has per 1,000 lines, by rule and by folder, as text, JSON or Markdown for a CI summary. It counts findings; it does not score quality ([#87](https://github.com/slopdam/slopdam/issues/87))
-- [ ] chatter-tagger v3: more log formats and languages, released only after it meets the bar on a new blind handwritten set, still optional ([#88](https://github.com/slopdam/slopdam/issues/88))
+- [x] 1.4 chatter-tagger v3: more log formats and languages, released only after it meets the bar on a new blind handwritten set, still optional ([#88](https://github.com/slopdam/slopdam/issues/88))
 
 ## Out of scope
 

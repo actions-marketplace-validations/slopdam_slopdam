@@ -4,7 +4,7 @@ build-backend = "hatchling.build"
 
 [project]
 name = "slopdam"
-version = "1.1.0"
+version = "1.2.0"
 description = "Logger formatter and linter that strips AI-generated patterns (em dashes, emoji, separators, markdown) from log output"
 readme = "README.md"
 license = "MIT"
