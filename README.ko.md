@@ -168,7 +168,7 @@ exclude = ["tests/**"]
 ```yaml
 repos:
   - repo: https://github.com/slopdam/slopdam
-    rev: v1.1.0
+    rev: v1.2.0
     hooks:
       - id: slopdam
 ```
@@ -177,7 +177,7 @@ GitHub Actions에서는 발견한 흔적을 PR에 주석(annotation)으로 표�
 
 ```yaml
 - uses: actions/checkout@v7
-- uses: slopdam/slopdam@v1.1.0
+- uses: slopdam/slopdam@v1.2.0
   with:
     paths: src/
     summary: "true"   # 선택: 작업 요약에 slopdam report 추가

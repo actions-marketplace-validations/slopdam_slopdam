@@ -168,7 +168,7 @@ exclude = ["tests/**"]
 ```yaml
 repos:
   - repo: https://github.com/slopdam/slopdam
-    rev: v1.1.0
+    rev: v1.2.0
     hooks:
       - id: slopdam
 ```
@@ -177,7 +177,7 @@ GitHub Actions, with findings shown as annotations on the pull request ([slopdam
 
 ```yaml
 - uses: actions/checkout@v7
-- uses: slopdam/slopdam@v1.1.0
+- uses: slopdam/slopdam@v1.2.0
   with:
     paths: src/
     summary: "true"   # optional: add slopdam report to the job summary
