@@ -11,7 +11,7 @@
 <p align="center">
   <a href="https://github.com/slopdam/slopdam/actions/workflows/ci.yml"><img src="https://github.com/slopdam/slopdam/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
   <a href="https://github.com/slopdam/slopdam/blob/main/spec/README.md"><img src="https://img.shields.io/badge/spec-v1%20conformance%20tested-informational.svg" alt="Spec v1: conformance tested"></a>
-  <a href="https://github.com/slopdam/slopdam/blob/main/LICENSE"><img src="https://img.shields.io/badge/license-MIT-blue.svg" alt="License: MIT"></a>
+  <a href="https://github.com/slopdam/slopdam/blob/main/LICENSE"><img src="https://img.shields.io/badge/license-Apache--2.0-blue.svg" alt="License: Apache-2.0"></a>
 </p>
 
 `slopdam` removes the traces AI coding tools leave in log messages and console output: em dashes and look-alike lines (including the Korean `ㅡ`), decorative emoji, separator lines, markdown bold, curly quotes and invisible characters. It gives exactly the same output as the Python, JavaScript and Go packages, because all of them are tested against the same [conformance cases](https://github.com/slopdam/slopdam/blob/main/spec/README.md).
@@ -102,4 +102,4 @@ mvn test
 
 ## License
 
-[MIT](https://github.com/slopdam/slopdam/blob/main/LICENSE)
+[Apache-2.0](https://github.com/slopdam/slopdam/blob/main/LICENSE)

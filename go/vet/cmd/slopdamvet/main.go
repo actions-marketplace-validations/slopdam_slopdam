@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: MIT
+// SPDX-License-Identifier: Apache-2.0
 
 // Command slopdamvet runs the slopdam analyzer on Go packages, on its own or as go vet's tool.
 //

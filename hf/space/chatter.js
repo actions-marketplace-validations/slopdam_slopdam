@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: MIT
+// SPDX-License-Identifier: Apache-2.0
 // The chatter model in the browser: the same tokenizer, guard and rebuild as slopdam.chatter in
 // Python, run on the int8 ONNX export of slopdam/chatter-tagger with onnxruntime-web.
 // hf/model/js_parity.py checks this file against the Python version.

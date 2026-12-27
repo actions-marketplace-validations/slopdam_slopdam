@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: MIT
+# SPDX-License-Identifier: Apache-2.0
 """Keep spec/ in sync with the Python reference implementation.
 
     python scripts/gen_spec.py            rewrite spec/rules.json and the expected outputs in spec/conformance.json

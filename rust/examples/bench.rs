@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: MIT
+// SPDX-License-Identifier: Apache-2.0
 // Time Sanitizer::clean on each line of a JSON-lines file of {"input": ...} rows and print the
 // per-line times in nanoseconds as a JSON array. scripts/bench_lines.py runs it:
 //   cargo run --release --example bench -- FILE PROFILE LEVEL

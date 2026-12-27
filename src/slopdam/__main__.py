@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: MIT
+# SPDX-License-Identifier: Apache-2.0
 """python -m slopdam: the same as the slopdam command."""
 import sys
 

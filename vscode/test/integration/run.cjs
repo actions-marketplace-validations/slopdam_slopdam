@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: MIT
+// SPDX-License-Identifier: Apache-2.0
 // Runs inside VS Code (--extensionTestsPath): open documents, wait for slopdam's diagnostics, apply a
 // quick fix and "Fix all in this file", and check the text. test/integration/launch.mjs starts it.
 "use strict";

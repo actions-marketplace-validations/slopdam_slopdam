@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: MIT
+# SPDX-License-Identifier: Apache-2.0
 """Record the README demo from real slopdam runs.
 
     python scripts/demo/make_demo.py            # writes docs/assets/demo*.gif and *-en.png / *-ko.png

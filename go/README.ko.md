@@ -12,7 +12,7 @@
   <a href="https://github.com/slopdam/slopdam/actions/workflows/ci.yml"><img src="https://github.com/slopdam/slopdam/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
   <a href="https://pkg.go.dev/github.com/slopdam/slopdam/go"><img src="https://pkg.go.dev/badge/github.com/slopdam/slopdam/go.svg" alt="Go reference"></a>
   <a href="https://github.com/slopdam/slopdam/blob/main/spec/README.ko.md"><img src="https://img.shields.io/badge/spec-v1%20conformance%20tested-informational.svg" alt="명세 v1: 적합성 테스트"></a>
-  <a href="https://github.com/slopdam/slopdam/blob/main/LICENSE"><img src="https://img.shields.io/badge/license-MIT-blue.svg" alt="라이선스: MIT"></a>
+  <a href="https://github.com/slopdam/slopdam/blob/main/LICENSE"><img src="https://img.shields.io/badge/license-Apache--2.0-blue.svg" alt="라이선스: Apache-2.0"></a>
 </p>
 
 `slopdam` 패키지는 AI 코딩 도구가 로그 메시지와 콘솔 출력에 남기는 흔적을 걷어냅니다. 긴 대시와 그와 닮은 선(한글 `ㅡ` 포함), 장식 이모지, 구분선, 마크다운 굵은 글씨, 둥근 따옴표, 보이지 않는 문자가 대상입니다. Python, JavaScript 패키지와 같은 [적합성 사례](https://github.com/slopdam/slopdam/blob/main/spec/README.ko.md)로 테스트하므로 결과가 똑같습니다.
@@ -108,4 +108,4 @@ go generate ./... && go test ./...
 
 ## 라이선스
 
-[MIT](https://github.com/slopdam/slopdam/blob/main/LICENSE)
+[Apache-2.0](https://github.com/slopdam/slopdam/blob/main/LICENSE)

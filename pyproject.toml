@@ -7,8 +7,8 @@ name = "slopdam"
 version = "1.2.0"
 description = "Logger formatter and linter that strips AI-generated patterns (em dashes, emoji, separators, markdown) from log output"
 readme = "README.md"
-license = "MIT"
-license-files = ["LICENSE", "THIRD_PARTY_NOTICES.md"]
+license = "Apache-2.0"
+license-files = ["LICENSE", "NOTICE", "THIRD_PARTY_NOTICES.md"]
 authors = [{ name = "The slopdam Authors" }]
 classifiers = [
     "Development Status :: 5 - Production/Stable",

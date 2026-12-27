@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: MIT
+# SPDX-License-Identifier: Apache-2.0
 """Measure clean() on typical log lines and print a Markdown table.
 
     python scripts/bench.py                    # print to stdout

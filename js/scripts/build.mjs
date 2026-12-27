@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: MIT
+// SPDX-License-Identifier: Apache-2.0
 // Build ESM and CommonJS output. src/spec.generated.ts is written from ../spec/rules.json
 // (the spec in this repository) first.
 import { execFileSync } from "node:child_process";

@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: MIT
+// SPDX-License-Identifier: Apache-2.0
 // Differential check against the Python reference: SLOPDAM_DIFF_CASES names a JSON-lines file of
 // {"i": input, "r": reader output, "d": dev output} written by Python. Skipped when it is not set.
 

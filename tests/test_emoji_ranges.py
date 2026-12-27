@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: MIT
+# SPDX-License-Identifier: Apache-2.0
 """The emoji table matches Unicode's emoji-data.txt (scripts/emoji_ranges.py)."""
 import re
 import sys

@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: MIT
+// SPDX-License-Identifier: Apache-2.0
 /**
  * Translate the Python `re` patterns in the spec into JavaScript regular expressions
  * with the `u` flag, keeping Python's meaning:

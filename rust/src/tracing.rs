@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: MIT
+// SPDX-License-Identifier: Apache-2.0
 //! `tracing` support (feature `tracing`): a field formatter for `tracing_subscriber::fmt` that
 //! cleans each event's message as it is written. The event itself is not changed, so other
 //! layers still see the original.

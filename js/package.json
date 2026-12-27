@@ -2,7 +2,7 @@
   "name": "@slopdam/core",
   "version": "0.8.0",
   "description": "Strip AI-generated traces (em dashes, emoji, separators, markdown) from log messages, with pino, winston and ESLint integrations. JavaScript port of slopdam, conformance-tested against its spec.",
-  "license": "MIT",
+  "license": "Apache-2.0",
   "author": "The slopdam Authors",
   "homepage": "https://github.com/slopdam/slopdam/tree/main/js#readme",
   "repository": {
@@ -85,7 +85,8 @@
     "./package.json": "./package.json"
   },
   "files": [
-    "dist"
+    "dist",
+    "NOTICE"
   ],
   "sideEffects": false,
   "engines": {

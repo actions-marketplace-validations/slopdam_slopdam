@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: MIT
+# SPDX-License-Identifier: Apache-2.0
 """slopdam.stream: cleaning text as it streams gives the same result as clean() on the whole text."""
 import asyncio
 import json

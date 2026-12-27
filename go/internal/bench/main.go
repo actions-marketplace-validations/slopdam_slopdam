@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: MIT
+// SPDX-License-Identifier: Apache-2.0
 
 // Command bench times Sanitizer.Clean on each line of a JSON-lines file of {"input": ...} rows and
 // prints the per-line times in nanoseconds as a JSON array. scripts/bench_lines.py runs it.

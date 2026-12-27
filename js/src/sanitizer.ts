@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: MIT
+// SPDX-License-Identifier: Apache-2.0
 /**
  * The slopdam engine, following ../spec/README.md step by step.
  * Patterns, character sets and the rule order come from the spec (src/spec.generated.ts);

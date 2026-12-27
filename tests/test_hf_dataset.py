@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: MIT
+# SPDX-License-Identifier: Apache-2.0
 """The Hugging Face dataset generator: deterministic, and its labels are slopdam's output."""
 import importlib.util
 import json

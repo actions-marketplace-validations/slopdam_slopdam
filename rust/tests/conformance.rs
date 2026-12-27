@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: MIT
+// SPDX-License-Identifier: Apache-2.0
 // Every case in spec/conformance.json, for both profiles, and the embedded spec matches spec/.
 // These read ../spec, so they run in the repository and are skipped in the published crate;
 // in CI a missing spec is an error.

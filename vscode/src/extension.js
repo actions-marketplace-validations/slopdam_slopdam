@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: MIT
+// SPDX-License-Identifier: Apache-2.0
 // slopdam for VS Code: AI-style traces in log messages as diagnostics, with quick fixes.
 "use strict";
 

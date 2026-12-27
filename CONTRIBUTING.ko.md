@@ -19,7 +19,7 @@ slopdam은 CLA 대신 [Developer Certificate of Origin 1.1](https://developercer
 git commit -s -m "dash: 반각 ㅡ(U+FFDA) 탐지"
 ```
 
-서명은 "이 변경을 MIT 라이선스로 제출할 권리가 나에게 있다"는 확인입니다. AI 도구로 작성한 코드도 마찬가지로, 제출한 내용에 대한 책임은 제출한 사람에게 있습니다.
+서명은 "이 변경을 Apache-2.0 라이선스로 제출할 권리가 나에게 있다"는 확인입니다. AI 도구로 작성한 코드도 마찬가지로, 제출한 내용에 대한 책임은 제출한 사람에게 있습니다.
 
 ## 규칙 추가와 변경
 

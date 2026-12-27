@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: MIT
+# SPDX-License-Identifier: Apache-2.0
 from .rules import LEVELS, PROFILES, RULES, Finding, Rule, Sanitizer
 from .stdlib import PlainFilter, PlainFormatter
 

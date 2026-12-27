@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: MIT
+// SPDX-License-Identifier: Apache-2.0
 // The pino and winston integrations against the real libraries (dev dependencies only).
 import assert from "node:assert/strict";
 import { createRequire } from "node:module";

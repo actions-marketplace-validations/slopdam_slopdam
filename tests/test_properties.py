@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: MIT
+# SPDX-License-Identifier: Apache-2.0
 """Property-based tests: invariants that must hold for any input, not just known cases.
 
 SLOPDAM_EXAMPLES=20000 python -m pytest tests/test_properties.py runs a longer search.

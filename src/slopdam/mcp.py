@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: MIT
+# SPDX-License-Identifier: Apache-2.0
 """An MCP server: ``slopdam mcp`` offers ``clean`` and ``check`` to agents and editors.
 
 It speaks the Model Context Protocol over stdio: one JSON-RPC 2.0 message per line on stdin,

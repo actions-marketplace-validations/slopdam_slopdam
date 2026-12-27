@@ -6,7 +6,7 @@ colorTo: green
 sdk: static
 app_file: index.html
 pinned: false
-license: mit
+license: apache-2.0
 short_description: Strip em dashes, emoji and markdown from log messages
 tags:
   - logging
