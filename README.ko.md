@@ -14,6 +14,7 @@
   <a href="https://pypi.org/project/slopdam/"><img src="https://img.shields.io/pypi/pyversions/slopdam.svg" alt="Python 버전"></a>
   <a href="https://github.com/slopdam/slopdam/blob/main/spec/README.ko.md"><img src="https://img.shields.io/badge/spec-conformance%20tested-informational.svg" alt="명세: 적합성 테스트"></a>
   <a href="https://github.com/slopdam/slopdam/blob/main/LICENSE"><img src="https://img.shields.io/badge/license-Apache--2.0-blue.svg" alt="라이선스: Apache-2.0"></a>
+  <a href="https://doi.org/10.5281/zenodo.25688761"><img src="https://img.shields.io/badge/DOI-10.5281%2Fzenodo.25688761-blue.svg" alt="DOI: 10.5281/zenodo.25688761"></a>
 </p>
 
 slopdam은 AI 코딩 도구가 로그 메시지와 콘솔 출력에 남기는 흔적을 걷어냅니다. 긴 대시와 그와 닮은 선(한글 `ㅡ` 포함), 장식 이모지, 구분선, 마크다운 굵은 글씨, 둥근 따옴표, 보이지 않는 문자가 대상입니다. 로그가 출력될 때 정리하고, 커밋하기 전에 소스 코드에서 찾아 고칩니다.
@@ -288,7 +289,17 @@ slopdam은 어느 언어에서나 같은 방식으로 동작하도록 만들고 
 
 ## 인용
 
-연구나 출판물에 slopdam을 쓰셨다면 인용해 주세요. 인용 정보는 [CITATION.cff](CITATION.cff)에 있고, GitHub의 "Cite this repository" 버튼으로 BibTeX나 APA 형식을 얻을 수 있습니다. 인용은 부탁이며 라이선스 조건은 아닙니다.
+연구나 출판물에 slopdam을 쓰셨다면 인용해 주세요. 인용 정보는 [CITATION.cff](CITATION.cff)에 있고, GitHub의 "Cite this repository" 버튼으로 BibTeX나 APA 형식을 얻을 수 있습니다. DOI [10.5281/zenodo.25688761](https://doi.org/10.5281/zenodo.25688761)은 모든 버전을 대표하며 최신 버전으로 연결됩니다. 사용한 버전을 정확히 밝히려면 그 페이지에서 해당 버전의 DOI를 쓰면 됩니다. 인용은 부탁이며 라이선스 조건은 아닙니다.
+
+```bibtex
+@software{slopdam,
+  title  = {slopdam: deterministic removal of AI-generated traces from log messages},
+  author = {{The slopdam Authors}},
+  year   = {2026},
+  doi    = {10.5281/zenodo.25688761},
+  url    = {https://github.com/slopdam/slopdam}
+}
+```
 
 ## 라이선스
 
