@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: MIT
+# SPDX-License-Identifier: Apache-2.0
 """Rewrite string literals in Python source, keeping everything else byte for byte.
 
 The AST picks which literals to touch (log/print call arguments, or every non-docstring

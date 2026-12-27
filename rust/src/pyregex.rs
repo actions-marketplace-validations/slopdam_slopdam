@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: MIT
+// SPDX-License-Identifier: Apache-2.0
 //! Translate the Python `re` patterns in the spec into fancy-regex patterns with Python's
 //! meaning, and Python's own character tests. Rust's `regex` crate has no lookbehind or back
 //! references, which the spec uses, so the engine is `fancy-regex`. The translation mirrors

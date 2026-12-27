@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: MIT
+# SPDX-License-Identifier: Apache-2.0
 """The Claude Code plugin in claude-plugin/: manifests parse, and the hook reports what check finds."""
 import json
 import os

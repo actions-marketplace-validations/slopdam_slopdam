@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: MIT
+# SPDX-License-Identifier: Apache-2.0
 """Build the slopdam/log-slop dataset for the Hugging Face Hub.
 
     python hf/dataset/generate.py                 # writes hf/dataset/out/

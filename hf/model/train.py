@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: MIT
+# SPDX-License-Identifier: Apache-2.0
 """Train the slopdam edit tagger on log-slop and score it on the held-out test split.
 
     python hf/model/train.py                       # reads hf/dataset/out/, writes hf/model/out/

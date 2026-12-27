@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: MIT
+# SPDX-License-Identifier: Apache-2.0
 """Fine-tune distilbert-base-multilingual-cased (Apache-2.0) as a token tagger on log-slop.
 
     python hf/model/finetune.py --check     # how many rows token tags can represent exactly

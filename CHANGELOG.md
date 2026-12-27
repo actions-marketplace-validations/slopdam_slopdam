@@ -4,6 +4,19 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). Ver
 
 ## [Unreleased]
 
+### Added
+- A DOI for all versions, [10.5281/zenodo.25688761](https://doi.org/10.5281/zenodo.25688761), in `CITATION.cff`, `NOTICE` and the README. Zenodo archives each GitHub release and gives it its own DOI; 1.3.0 is the first one.
+
+## [1.3.0] - 2026-12-27
+
+The first release under Apache-2.0. The code and its output are the same as in 1.2.0.
+
+### Added
+- `CITATION.cff`, for GitHub's "Cite this repository" button and for archives such as Zenodo.
+
+### Changed
+- The license is now Apache-2.0 instead of MIT. Redistributors have to pass on the attribution in the new `NOTICE` file, contributors grant a patent license, and the license grants no right to the project name. Versions already released stay under MIT. This covers every package in the repository; the log-slop dataset stays under MIT. No output changes.
+
 ## [1.2.0] - 2026-12-13
 
 chatter-tagger v3: `--chatter` removes openers in Spanish and inside JSON, logfmt and timestamped lines. No output changes from 1.1.0; every released conformance case keeps its output.

@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: MIT
+# SPDX-License-Identifier: Apache-2.0
 """Per-line latency of slopdam on log-slop's test split, in every port that runs here.
 
     python scripts/bench_lines.py              # rules: Python, JavaScript (needs `cd js && npm run build`), Go, Rust

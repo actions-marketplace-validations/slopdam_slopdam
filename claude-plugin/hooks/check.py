@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: MIT
+# SPDX-License-Identifier: Apache-2.0
 """PostToolUse hook: run `slopdam check` on the file Claude just wrote or edited.
 
 Findings go back to Claude as additional context next to the tool result; nothing is blocked

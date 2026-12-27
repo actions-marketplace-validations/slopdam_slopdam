@@ -43,4 +43,4 @@ node test/integration/launch.mjs "/Applications/Visual Studio Code.app/Contents/
 
 The integration tests call the quick-fix provider directly: VS Code 1.137 does not return code actions registered by an extension under development through `vscode.executeCodeActionProvider`.
 
-MIT.
+Apache-2.0.

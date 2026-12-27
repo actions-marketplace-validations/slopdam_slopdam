@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: MIT
+# SPDX-License-Identifier: Apache-2.0
 """Command line entry point.
 
     slopdam check [PATH ...]   report rule hits, exit 1 if any (- reads stdin)

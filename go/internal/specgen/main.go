@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: MIT
+// SPDX-License-Identifier: Apache-2.0
 
 // Command specgen writes spec_data.go from ../spec/rules.json, so the module carries the
 // spec without reaching outside its own directory. Run with `go generate` in go/.

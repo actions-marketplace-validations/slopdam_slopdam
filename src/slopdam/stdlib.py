@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: MIT
+# SPDX-License-Identifier: Apache-2.0
 """Adapters for the standard library ``logging`` module.
 
 Typical routing: one logger, a ``reader`` handler for people and a ``dev`` handler for files.

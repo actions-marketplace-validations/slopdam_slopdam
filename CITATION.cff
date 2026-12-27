@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use slopdam in research or a publication, please cite it with this metadata."
+type: software
+title: "slopdam: deterministic removal of AI-generated traces from log messages"
+abstract: "slopdam removes the traces that AI coding tools leave in log messages (em dashes, emoji, markdown, separators) with deterministic rules that give the same output in Python, JavaScript, Go, Java and Rust."
+authors:
+  - name: "The slopdam Authors"
+# The DOI of all versions; Zenodo also gives each release its own.
+doi: 10.5281/zenodo.25688761
+license: Apache-2.0
+repository-code: "https://github.com/slopdam/slopdam"
+url: "https://slopdam.github.io/slopdam/"
+keywords:
+  - logging
+  - linter
+  - text cleaning
+  - AI-generated text

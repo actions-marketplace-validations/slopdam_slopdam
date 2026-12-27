@@ -72,4 +72,4 @@ tracing::info!(rows = 3, "✅ **Saved** — done 🎉");
 
 The rules are not written in Rust. They come from slopdam's language-neutral spec (`src/spec.json`, a copy of the repository's `spec/rules.json`), and only the context-dependent actions are code. The tests run every conformance case, and on 40,000 random inputs the output and the findings match the Python reference exactly.
 
-MIT. See the [main repository](https://github.com/slopdam/slopdam) for the rules, other languages and the linter.
+Apache-2.0. See the [main repository](https://github.com/slopdam/slopdam) for the rules, other languages and the linter.

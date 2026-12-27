@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: MIT
+# SPDX-License-Identifier: Apache-2.0
 """slopdam report: counts per 1,000 lines, by rule and by folder, in text, JSON and Markdown."""
 import io
 import json

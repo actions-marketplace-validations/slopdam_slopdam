@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: MIT
+// SPDX-License-Identifier: Apache-2.0
 // Which strings to check and what slopdam finds in them, without VS Code, so it can be tested on
 // its own. Like `slopdam check` on Python files, each string literal is checked on its own, so the
 // rules that look at the start of a message (bullets, headings, status emoji, openers) work, and

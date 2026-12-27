@@ -72,4 +72,4 @@ tracing::info!(rows = 3, "✅ **Saved** — done 🎉");
 
 규칙은 Rust로 쓰지 않았습니다. slopdam의 언어 중립 spec(`src/spec.json`, 저장소 `spec/rules.json`의 사본)에서 읽고, 문맥에 따라 판단하는 동작만 코드로 썼습니다. 테스트는 conformance 케이스를 모두 돌리고, 무작위 입력 4만 개에서 출력과 findings가 Python 기준 구현과 정확히 같습니다.
 
-MIT. 규칙, 다른 언어, 린터는 [메인 저장소](https://github.com/slopdam/slopdam/blob/main/README.ko.md)를 보세요.
+Apache-2.0. 규칙, 다른 언어, 린터는 [메인 저장소](https://github.com/slopdam/slopdam/blob/main/README.ko.md)를 보세요.

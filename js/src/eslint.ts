@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: MIT
+// SPDX-License-Identifier: Apache-2.0
 /**
  * ESLint plugin (flat config). The rule slopdam/no-slop reports AI traces in the string
  * arguments of log calls and fixes them:

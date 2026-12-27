@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: MIT
+// SPDX-License-Identifier: Apache-2.0
 // Every case in slopdam's spec/conformance.json, for both profiles, in the ESM and CommonJS builds.
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";

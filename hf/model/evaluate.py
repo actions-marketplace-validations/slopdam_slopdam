@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: MIT
+# SPDX-License-Identifier: Apache-2.0
 """Score a trained tagger on handwritten.jsonl: log lines written by hand, with openers the
 generator never uses, plus lines that only look like chatter and must stay as they are.
 

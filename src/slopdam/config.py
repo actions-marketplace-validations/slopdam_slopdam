@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: MIT
+# SPDX-License-Identifier: Apache-2.0
 """Project configuration: ``slopdam.toml`` or ``[tool.slopdam]`` in ``pyproject.toml``.
 
     profile = "dev"              # reader | dev

@@ -43,4 +43,4 @@ node test/integration/launch.mjs "/Applications/Visual Studio Code.app/Contents/
 
 통합 테스트는 빠른 수정 제공자를 직접 호출합니다. VS Code 1.137은 개발 중인 확장이 등록한 코드 액션을 `vscode.executeCodeActionProvider`로 돌려주지 않기 때문입니다.
 
-MIT.
+Apache-2.0.
