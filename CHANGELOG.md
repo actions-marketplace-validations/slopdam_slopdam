@@ -4,6 +4,10 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). Ver
 
 ## [Unreleased]
 
+## [1.3.0] - 2026-12-27
+
+The first release under Apache-2.0. The code and its output are the same as in 1.2.0.
+
 ### Added
 - `CITATION.cff`, for GitHub's "Cite this repository" button and for archives such as Zenodo.
 
