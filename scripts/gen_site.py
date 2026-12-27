@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: MIT
+# SPDX-License-Identifier: Apache-2.0
 """Build the documentation site (GitHub Pages) from spec/ and docs/RULES*.md.
 
     python scripts/gen_site.py [OUT]     write the site to OUT (default: site/)
@@ -73,7 +73,7 @@ TEXT = {
         "input": "input",
         "options": "options",
         "contents": "Rules in order",
-        "footer": "MIT License. Generated from the repository by scripts/gen_site.py.",
+        "footer": "Apache License 2.0. Generated from the repository by scripts/gen_site.py.",
     },
     "ko": {
         "lang": "ko",
@@ -114,7 +114,7 @@ TEXT = {
         "input": "입력",
         "options": "옵션",
         "contents": "실행 순서",
-        "footer": "MIT 라이선스. 저장소에서 scripts/gen_site.py로 생성했습니다.",
+        "footer": "Apache License 2.0. 저장소에서 scripts/gen_site.py로 생성했습니다.",
     },
 }
 

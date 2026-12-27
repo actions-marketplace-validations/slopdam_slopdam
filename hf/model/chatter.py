@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: MIT
+# SPDX-License-Identifier: Apache-2.0
 """The tagger's guard and inference live in src/slopdam/chatter.py, which is also published on the
 Hub as the model's chatter.py. This file keeps `from chatter import ...` working for the training
 and evaluation scripts in this folder."""

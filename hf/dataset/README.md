@@ -192,7 +192,7 @@ The rule list holds no opener of this version's `test` split; the 9 it removes a
 
 ## License and citation
 
-MIT, like slopdam. The text was written for this dataset, except `real`: those messages come from ma-pmo-ext (AGPL-3.0, or a commercial license), and its authors, who also maintain slopdam, include them here under MIT.
+MIT (the slopdam code is Apache-2.0). The text was written for this dataset, except `real`: those messages come from ma-pmo-ext (AGPL-3.0, or a commercial license), and its authors, who also maintain slopdam, include them here under MIT.
 
 ```bibtex
 @misc{slopdam_log_slop_2026,

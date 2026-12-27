@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: MIT
+# SPDX-License-Identifier: Apache-2.0
 """Export the tagger to ONNX and quantize it to int8 for the browser demo.
 
     python hf/model/export_onnx.py     # writes out/onnx/model.onnx and out/onnx/model_int8.onnx

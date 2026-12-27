@@ -4,7 +4,7 @@
   "description": "Find and fix AI-style traces in log messages: em dashes and the Korean ㅡ, emoji, markdown, curly quotes, separators, chatty openers.",
   "version": "0.2.0",
   "publisher": "slopdam",
-  "license": "MIT",
+  "license": "Apache-2.0",
   "icon": "icon.png",
   "homepage": "https://github.com/slopdam/slopdam/tree/main/vscode",
   "repository": { "type": "git", "url": "https://github.com/slopdam/slopdam.git", "directory": "vscode" },

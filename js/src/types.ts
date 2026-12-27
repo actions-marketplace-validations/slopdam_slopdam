@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: MIT
+// SPDX-License-Identifier: Apache-2.0
 /** Shape of slopdam's spec/rules.json (spec_version 1). */
 
 export type Profile = "reader" | "dev";

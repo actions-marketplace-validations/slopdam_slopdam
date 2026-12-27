@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: MIT
+# SPDX-License-Identifier: Apache-2.0
 """slopdam.chatter: the guard always runs; the model tests need `pip install "slopdam[chatter]"`."""
 import builtins
 import io

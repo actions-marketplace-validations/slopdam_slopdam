@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: MIT
+# SPDX-License-Identifier: Apache-2.0
 """Score a chatter-tagger on handwritten sets, the way slopdam runs it (guard and message extraction).
 
     python hf/model/score_hand.py 8 9                       # the released model, at chatter.REVISION

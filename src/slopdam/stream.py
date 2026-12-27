@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: MIT
+# SPDX-License-Identifier: Apache-2.0
 """Clean text while it streams, one finished line at a time.
 
     from slopdam.stream import clean_stream

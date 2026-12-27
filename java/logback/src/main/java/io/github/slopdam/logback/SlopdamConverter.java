@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: MIT
+// SPDX-License-Identifier: Apache-2.0
 package io.github.slopdam.logback;
 
 import ch.qos.logback.classic.Level;

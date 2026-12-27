@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: MIT
+// SPDX-License-Identifier: Apache-2.0
 
 // Package vet is a go/analysis analyzer that reports AI traces (em dashes, emoji, separators,
 // markdown) in the string arguments of log calls and suggests fixes.

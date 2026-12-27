@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: MIT
+// SPDX-License-Identifier: Apache-2.0
 // Start an installed VS Code with a throwaway profile and run test/integration/run.cjs in it.
 //   node test/integration/launch.mjs "/Applications/Visual Studio Code.app/Contents/MacOS/Electron"
 import { execFileSync } from "node:child_process";

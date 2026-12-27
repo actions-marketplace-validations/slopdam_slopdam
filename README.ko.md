@@ -13,7 +13,7 @@
   <a href="https://pypi.org/project/slopdam/"><img src="https://img.shields.io/pypi/v/slopdam.svg" alt="PyPI"></a>
   <a href="https://pypi.org/project/slopdam/"><img src="https://img.shields.io/pypi/pyversions/slopdam.svg" alt="Python 버전"></a>
   <a href="https://github.com/slopdam/slopdam/blob/main/spec/README.ko.md"><img src="https://img.shields.io/badge/spec-conformance%20tested-informational.svg" alt="명세: 적합성 테스트"></a>
-  <a href="https://github.com/slopdam/slopdam/blob/main/LICENSE"><img src="https://img.shields.io/badge/license-MIT-blue.svg" alt="라이선스: MIT"></a>
+  <a href="https://github.com/slopdam/slopdam/blob/main/LICENSE"><img src="https://img.shields.io/badge/license-Apache--2.0-blue.svg" alt="라이선스: Apache-2.0"></a>
 </p>
 
 slopdam은 AI 코딩 도구가 로그 메시지와 콘솔 출력에 남기는 흔적을 걷어냅니다. 긴 대시와 그와 닮은 선(한글 `ㅡ` 포함), 장식 이모지, 구분선, 마크다운 굵은 글씨, 둥근 따옴표, 보이지 않는 문자가 대상입니다. 로그가 출력될 때 정리하고, 커밋하기 전에 소스 코드에서 찾아 고칩니다.
@@ -286,6 +286,10 @@ slopdam은 어느 언어에서나 같은 방식으로 동작하도록 만들고 
 
 기여를 환영합니다. [CONTRIBUTING.ko.md](CONTRIBUTING.ko.md)를 읽어 주세요. 모든 커밋에는 DCO 서명(`git commit -s`)이 필요합니다. 보안 문제는 [SECURITY.ko.md](SECURITY.ko.md)의 방법으로 비공개 신고해 주세요. 운영 방식은 [GOVERNANCE.ko.md](GOVERNANCE.ko.md), 커뮤니티 규칙은 [행동 강령](CODE_OF_CONDUCT.ko.md)을 따릅니다.
 
+## 인용
+
+연구나 출판물에 slopdam을 쓰셨다면 인용해 주세요. 인용 정보는 [CITATION.cff](CITATION.cff)에 있고, GitHub의 "Cite this repository" 버튼으로 BibTeX나 APA 형식을 얻을 수 있습니다. 인용은 부탁이며 라이선스 조건은 아닙니다.
+
 ## 라이선스
 
-[MIT](LICENSE). 외부 구성 요소는 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)에 있습니다.
+[Apache-2.0](LICENSE). slopdam이나 slopdam으로 만든 것을 재배포할 때는 라이선스와 [NOTICE](NOTICE)의 저작자 표시를 함께 전달해야 합니다. MIT로 배포한 버전은 계속 MIT입니다. 외부 구성 요소는 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)에 있습니다.

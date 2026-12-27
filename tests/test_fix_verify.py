@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: MIT
+# SPDX-License-Identifier: Apache-2.0
 """slopdam fix --verify: a fix may change the text inside string literals and nothing else."""
 import textwrap
 

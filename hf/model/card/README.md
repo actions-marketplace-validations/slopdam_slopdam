@@ -119,7 +119,7 @@ How the bar was met, in full. This is the third round on Spanish and structured 
 
 ## License
 
-Apache-2.0, the license of the base model. The training data and the slopdam code are MIT.
+Apache-2.0, the license of the base model. The slopdam code is Apache-2.0 too; the training data is MIT.
 
 ## 한국어 요약
 

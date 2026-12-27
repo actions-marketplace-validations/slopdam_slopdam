@@ -2,6 +2,11 @@
 
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## [Unreleased]
+
+### Changed
+- The license is now Apache-2.0 instead of MIT. Redistributors have to pass on the attribution in the new `NOTICE` file, contributors grant a patent license, and the license grants no right to the project name. Versions already released stay under MIT.
+
 ## [0.2.0] - 2026-11-29
 
 ### Changed

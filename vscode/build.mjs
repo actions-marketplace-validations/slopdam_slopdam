@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: MIT
+// SPDX-License-Identifier: Apache-2.0
 // Bundle the extension and @slopdam/core into one CommonJS file, so the .vsix needs no node_modules.
 import { build } from "esbuild";
 

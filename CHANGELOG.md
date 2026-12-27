@@ -4,6 +4,12 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). Ver
 
 ## [Unreleased]
 
+### Added
+- `CITATION.cff`, for GitHub's "Cite this repository" button and for archives such as Zenodo.
+
+### Changed
+- The license is now Apache-2.0 instead of MIT. Redistributors have to pass on the attribution in the new `NOTICE` file, contributors grant a patent license, and the license grants no right to the project name. Versions already released stay under MIT. This covers every package in the repository; the log-slop dataset stays under MIT. No output changes.
+
 ## [1.2.0] - 2026-12-13
 
 chatter-tagger v3: `--chatter` removes openers in Spanish and inside JSON, logfmt and timestamped lines. No output changes from 1.1.0; every released conformance case keeps its output.

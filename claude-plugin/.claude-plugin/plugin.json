@@ -5,6 +5,6 @@
   "author": { "name": "The slopdam Authors", "url": "https://github.com/slopdam" },
   "homepage": "https://github.com/slopdam/slopdam/tree/main/claude-plugin",
   "repository": "https://github.com/slopdam/slopdam",
-  "license": "MIT",
+  "license": "Apache-2.0",
   "keywords": ["logging", "linter", "em-dash", "emoji", "korean", "slop"]
 }

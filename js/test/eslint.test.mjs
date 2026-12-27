@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: MIT
+// SPDX-License-Identifier: Apache-2.0
 // slopdam/no-slop with ESLint's RuleTester (ESLint is a dev dependency only).
 import assert from "node:assert/strict";
 import { createRequire } from "node:module";

@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: MIT
+# SPDX-License-Identifier: Apache-2.0
 """``slopdam report``: how many traces a codebase has per 1,000 lines, by rule and by folder.
 
 It counts findings that slopdam can name. It gives no score, weights or grades: whether code or

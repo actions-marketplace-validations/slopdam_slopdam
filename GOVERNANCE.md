@@ -50,4 +50,4 @@ To keep the output you have, pin the major version: `slopdam>=1,<2` (pip), `^1.0
 ## Name and trademark
 
 - The maintainers manage the project name and logo.
-- Forks and redistribution are free under the MIT license. Please do not publish packages under the same name in a way that could be mistaken for the official release.
+- Forks and redistribution are free under the Apache-2.0 license, which asks redistributors to pass on the attribution in [NOTICE](NOTICE) and grants no right to the project name or logo. Please do not publish packages under the same name in a way that could be mistaken for the official release.

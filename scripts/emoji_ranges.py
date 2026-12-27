@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: MIT
+# SPDX-License-Identifier: Apache-2.0
 """The characters `emoji.pictograph` removes, built from Unicode's emoji-data.txt.
 
 scripts/gen_spec.py writes the result into src/slopdam/rules.py (between the BEGIN and END

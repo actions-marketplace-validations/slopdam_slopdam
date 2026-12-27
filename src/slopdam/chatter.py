@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: MIT
+# SPDX-License-Identifier: Apache-2.0
 """Remove chatty openers ("Great news!", "Heads up:", "살펴보겠습니다.") with slopdam/chatter-tagger.
 
     pip install "slopdam[chatter]"

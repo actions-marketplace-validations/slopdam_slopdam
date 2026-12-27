@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: MIT
+# SPDX-License-Identifier: Apache-2.0
 """The Python package must pass the language-neutral cases in spec/conformance.json."""
 import json
 import logging

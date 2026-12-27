@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: MIT
+# SPDX-License-Identifier: Apache-2.0
 """Check hf/space/chatter.js against slopdam.chatter: same word pieces, and the same output from
 the same model labels, on log-slop test, the handwritten sets and the real messages.
 

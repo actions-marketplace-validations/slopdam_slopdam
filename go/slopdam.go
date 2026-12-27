@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: MIT
+// SPDX-License-Identifier: Apache-2.0
 
 // Package slopdam strips the traces AI coding tools leave in log messages: em dashes and
 // the Korean ㅡ, emoji, separator lines, markdown bold, curly quotes and invisible characters.

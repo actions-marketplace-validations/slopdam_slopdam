@@ -19,7 +19,7 @@ slopdam uses the [Developer Certificate of Origin 1.1](https://developercertific
 git commit -s -m "dash: detect halfwidth eu (U+FFDA)"
 ```
 
-By signing off you confirm that you have the right to submit the change under the MIT license. The same applies to code written with AI tools: you are responsible for what you submit.
+By signing off you confirm that you have the right to submit the change under the Apache-2.0 license. The same applies to code written with AI tools: you are responsible for what you submit.
 
 ## Adding or changing a rule
 

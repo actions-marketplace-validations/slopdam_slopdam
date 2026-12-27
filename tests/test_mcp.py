@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: MIT
+# SPDX-License-Identifier: Apache-2.0
 """slopdam mcp: the Model Context Protocol server (src/slopdam/mcp.py)."""
 import io
 import json
