@@ -14,6 +14,7 @@
   <a href="https://pypi.org/project/slopdam/"><img src="https://img.shields.io/pypi/pyversions/slopdam.svg" alt="Python versions"></a>
   <a href="https://github.com/slopdam/slopdam/blob/main/spec/README.md"><img src="https://img.shields.io/badge/spec-conformance%20tested-informational.svg" alt="Spec: conformance tested"></a>
   <a href="https://github.com/slopdam/slopdam/blob/main/LICENSE"><img src="https://img.shields.io/badge/license-Apache--2.0-blue.svg" alt="License: Apache-2.0"></a>
+  <a href="https://doi.org/10.5281/zenodo.25688761"><img src="https://img.shields.io/badge/DOI-10.5281%2Fzenodo.25688761-blue.svg" alt="DOI: 10.5281/zenodo.25688761"></a>
 </p>
 
 slopdam removes the traces AI coding tools leave in log messages and console output: em dashes and look-alike lines (including the Korean `ㅡ`), decorative emoji, separator lines, markdown bold, curly quotes and invisible characters. It cleans messages as they are written, and finds and fixes them in source code before they are committed.
@@ -288,7 +289,17 @@ Contributions are welcome. Please read [CONTRIBUTING.md](https://github.com/slop
 
 ## Citation
 
-If you use slopdam in research or a publication, please cite it. The metadata is in [CITATION.cff](https://github.com/slopdam/slopdam/blob/main/CITATION.cff), and GitHub's "Cite this repository" button turns it into BibTeX or APA. Citing is a request, not a license condition.
+If you use slopdam in research or a publication, please cite it. The metadata is in [CITATION.cff](https://github.com/slopdam/slopdam/blob/main/CITATION.cff), and GitHub's "Cite this repository" button turns it into BibTeX or APA. The DOI [10.5281/zenodo.25688761](https://doi.org/10.5281/zenodo.25688761) stands for all versions and leads to the latest one; to cite the exact version you used, take its own DOI from that page. Citing is a request, not a license condition.
+
+```bibtex
+@software{slopdam,
+  title  = {slopdam: deterministic removal of AI-generated traces from log messages},
+  author = {{The slopdam Authors}},
+  year   = {2026},
+  doi    = {10.5281/zenodo.25688761},
+  url    = {https://github.com/slopdam/slopdam}
+}
+```
 
 ## License
 

@@ -5,6 +5,8 @@ title: "slopdam: deterministic removal of AI-generated traces from log messages"
 abstract: "slopdam removes the traces that AI coding tools leave in log messages (em dashes, emoji, markdown, separators) with deterministic rules that give the same output in Python, JavaScript, Go, Java and Rust."
 authors:
   - name: "The slopdam Authors"
+# The DOI of all versions; Zenodo also gives each release its own.
+doi: 10.5281/zenodo.25688761
 license: Apache-2.0
 repository-code: "https://github.com/slopdam/slopdam"
 url: "https://slopdam.github.io/slopdam/"
