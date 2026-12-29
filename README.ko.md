@@ -276,7 +276,7 @@ strip(["좋은 소식이에요, 캐시가 다시 채워졌습니다", "Finally b
 
 slopdam은 어느 언어에서나 같은 방식으로 동작하도록 만들고 있습니다.
 
-- **지금 가능한 것:** `slopdam check`는 JavaScript, TypeScript, Java, Kotlin, Go, Rust, Ruby, PHP, Swift의 로그와 print 호출을 줄 단위로 검사하고, pre-commit 훅과 GitHub Action도 같은 파일을 다룹니다. `slopdam clean`은 파이프로 어떤 프로그램의 출력이든 정리합니다: `node server.js 2>&1 | slopdam clean --profile dev`
+- **지금 가능한 것:** `slopdam check`는 JavaScript, TypeScript, Java, Kotlin, Go, Rust, Ruby, PHP, Swift의 로그와 print 호출을 줄 단위로 검사하고, pre-commit 훅과 GitHub Action도 같은 파일을 다룹니다. `slopdam clean`은 파이프로 어떤 프로그램의 출력이든 정리합니다: `node server.js 2>&1 | slopdam --profile dev clean`
 - **언어별 패키지:** 동작은 Python과 별개로 [spec/](https://github.com/slopdam/slopdam/blob/main/spec/README.ko.md)에 정의되어 있습니다. 규칙 목록과, 모든 구현이 통과해야 하는 적합성 사례입니다. JavaScript, TypeScript 패키지 [@slopdam/core](https://github.com/slopdam/slopdam/blob/main/js/README.ko.md)는 `js/`에, Go 모듈 [github.com/slopdam/slopdam/go](https://github.com/slopdam/slopdam/blob/main/go/README.ko.md)는 `go/`에 있고 Java 라이브러리 [io.github.slopdam:slopdam](https://github.com/slopdam/slopdam/blob/main/java/README.ko.md)는 `java/`에, `tracing` 포매터를 갖춘 Rust 크레이트 [slopdam](https://github.com/slopdam/slopdam/blob/main/rust/README.ko.md)은 `rust/`에 있고 모두 모든 사례를 통과합니다.
 
 ## 규칙
